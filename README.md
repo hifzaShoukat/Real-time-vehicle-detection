@@ -1,2 +1,26 @@
-# Real-time-vehicle-detection
-A real-time vehicle detection system that uses computer vision and deep learning techniques to detect and identify vehicles from live video streams or recorded footage. The system aims to provide accurate and efficient vehicle detection for traffic monitoring and intelligent transportation applications.
+## Project Features
+- Real-time vehicle detection
+- Live video stream processing
+- YOLO-based object detection
+- OpenCV for image processing
+- Flask-based web interface
+
+## Technologies Used
+- Python
+- YOLO
+- OpenCV
+- Flask
+- Deep Learning
+
+## Project Description
+This project detects vehicles from live video streams using computer vision and deep learning.
+
+## Installation
+Install the required libraries:
+
+pip install flask opencv-python ultralytics
+
+## How to Run
+Run the application using:
+
+python app.py
